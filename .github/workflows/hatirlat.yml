@@ -1,0 +1,34 @@
+name: hatirlat
+on:
+  schedule:
+    - cron: "37 16 * * *" # her gün 19.37 (Türkiye)
+  workflow_dispatch:
+    inputs:
+      deneme:
+        description: "Deneme bildirimi gönder"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  actions: write
+jobs:
+  hatirlat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --ignore-scripts web-push@3.6.7
+      - run: node hatirlat.mjs
+        env:
+          PANEL_KULLANICI: ${{ secrets.PANEL_KULLANICI }}
+          PANEL_SIFRE: ${{ secrets.PANEL_SIFRE }}
+          VAPID_GIZLI: ${{ secrets.VAPID_GIZLI }}
+          DENEME: ${{ inputs.deneme }}
+      # GitHub 60 gün hareketsiz depoda zamanlamayı kapatır; bu adım açık tutmayı dener.
+      - if: always()
+        continue-on-error: true
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/hatirlat.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
