@@ -8,10 +8,10 @@ export function mesaj(kv,today){
   if(today<P.start)return null;
   const g=new Date(ms(today)).getUTCDay(),hard=T.filter(t=>t.hard&&diff(t.late,today)>=0&&diff(t.late,today)<=2).sort((a,b)=>a.late<b.late?-1:1)[0];
   const ad=t=>(['Bonn','Chemnitz','Leipzig','Vize'].includes(t.prog)?t.prog+': ':'')+t.title;
-  if(hard){const n=diff(hard.late,today);return{title:n?`Resmî son güne ${n} gün`:'Resmî son gün bugün',body:ad(hard),url:'./#isler',tag:'son'}}
-  if(g===0){const w=kv['weeks/'+plus(today,-6)]||{},s=['bas','alm','spo','muz'].map((k,i)=>`${['Başvuru','Almanca','Spor','Müzik'][i]} ${((w[k]||0)/60).toLocaleString('tr-TR')}`);const any=['bas','alm','spo','muz'].some(k=>w[k]);
-    return{title:'Haftalık özet zamanı',body:(any?s.join(' · ')+' saat.':'Bu haftanın saatlerini ekle.')+(T[0]?` Sıradaki iş: ${ad(T[0])}`:''),url:'./#haftam',tag:'hafta'}}
-  if((g===1||g===4)&&T[0]){const t=T[0],n=diff(t.opt,today);return{title:'Bu akşamın işi',body:`${ad(t)} (${n<0?`${-n} gün gecikti`:n===0?'bugün':fmt(t.opt)})`,url:'./#panel',tag:'is'}}
+  if(hard){const n=diff(hard.late,today);return{title:n?`Resmî son güne ${n} gün`:'Resmî son gün bugün',body:ad(hard),url:'./#gorev',tag:'son'}}
+  if(g===0){const n=[0,1,2,3,4,5,6].filter(i=>Object.keys(kv['days/'+plus(today,-i)]?.c||{}).length).length;
+    return{title:'Haftalık özet zamanı',body:(n?`Bu hafta ${n} gün işaretledin.`:'Bu haftanın günlerini işaretlemeyi unutma.')+(T[0]?` Sıradaki iş: ${ad(T[0])}`:''),url:'./#gorev',tag:'hafta'}}
+  if((g===1||g===4)&&T[0]){const t=T[0],n=diff(t.opt,today);return{title:'Bu akşamın işi',body:`${ad(t)} (${n<0?`${-n} gün gecikti`:n===0?'bugün':fmt(t.opt)})`,url:'./#bugun',tag:'is'}}
   return null}
 async function main(){
   const C=(()=>{const w={};new Function('window',readFileSync('config.js','utf8'))(w);return w.PANEL})(),E=process.env;
@@ -21,7 +21,7 @@ async function main(){
   if(!r.ok)throw new Error('Giriş yapılamadı: '+r.status);const tok=(await r.json()).access_token,H={apikey:C.key,authorization:'Bearer '+tok};
   r=await fetch(C.url+'/rest/v1/kv?select=path,data',{headers:H});if(!r.ok)throw new Error('Kayıtlar okunamadı: '+r.status);
   const kv=Object.fromEntries((await r.json()).map(x=>[x.path,x.data]));if(!kv['plan/main'])throw new Error('Plan yüklenmemiş');
-  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Istanbul'}),m=E.DENEME==='true'?{title:'Bildirimler çalışıyor',body:'Hatırlatmalar bu cihaza gelecek.',url:'./#panel'}:mesaj(kv,today);
+  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Istanbul'}),m=E.DENEME==='true'?{title:'Bildirimler çalışıyor',body:'Hatırlatmalar bu cihaza gelecek.',url:'./#bugun'}:mesaj(kv,today);
   if(!m){console.log('Bugün bildirim yok');return}
   const wp=(await import('web-push')).default;wp.setVapidDetails('https://github.com/'+(E.GITHUB_REPOSITORY||'panel'),C.vapid,E.VAPID_GIZLI);
   const S=Object.entries(kv).filter(([k])=>k.startsWith('push/'));let ok=0,bad=0;
