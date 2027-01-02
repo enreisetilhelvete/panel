@@ -1,0 +1,169 @@
+{
+ "steps": [
+  "Gitmeden önce Almanca ve İngilizce CV'ni hazırla. Kabul aldığın şehirden 5 yer seç.",
+  "Varınca adres kaydını, banka hesabını, sigortanı ve üniversite kaydını tamamla. Öğrenci belgen olmadan öğrenci işlerinin çoğuna giremezsin.",
+  "Vizendeki veya oturum kartındaki çalışma notunu oku. 140 tam / 280 yarım gün yazmalı.",
+  "Önce üniversite ilanlarına, sonra maaşlı ders işlerine, en son mensa ve kargo işlerine başvur. CV, kısa e-posta ve öğrenci belgesi gönder.",
+  "Bir hafta cevap gelmezse ara. Mensa ve etüt merkezlerine şahsen uğramak da işe yarar.",
+  "İmzadan önce sözleşme türüne bak. Arbeitsvertrag, Minijob veya Werkstudent uygundur. Honorar veya freie Mitarbeit görürsen dur."
+ ],
+ "rules": [
+  "AB dışından öğrenciler yılda 140 tam veya 280 yarım gün çalışabilir. 4 saate kadar olan gün yarım sayılır.",
+  "Üniversitedeki asistan işleri bu gün hakkından düşmez.",
+  "Serbest iş (Honorar, freelance, kendi özel dersin) için önce yabancılar dairesinden izin gerekir.",
+  "Ders döneminde haftada 20 saati geçme.",
+  "2027'de taban ücret saatte brüt 14,60 €, minijob sınırı ayda 633 €. Ekimde yeniden kontrol et."
+ ],
+ "cities": [
+  {
+   "id": "bonn",
+   "name": "Bonn",
+   "places": [
+    {
+     "id": "j-b1",
+     "name": "Bonn Üniversitesi",
+     "what": "Asistanlık. Dil kursu bürosu ve uluslararası ofis daha önce öğrenci aradı.",
+     "type": "ok",
+     "how": "Lisansın bittiği için WHF ilanlarına bak. SHK ilanlarının bazıları lisans mezununu almıyor. İlandaki adrese CV ve ön yazı gönder.",
+     "url": "https://www.uni-bonn.de/de/universitaet/arbeiten-an-der-uni/stellenangebote/stellenangebote-fuer-studierende-und-praktikant-innen"
+    },
+    {
+     "id": "j-b2",
+     "name": "Deutsche Welle",
+     "what": "Uluslararası yayın kuruluşu. Öğrenci işleri haftada 10–20 saat olabiliyor.",
+     "type": "ok",
+     "how": "Kariyer sitesinde Studentische Hilfskraft ara, oradan başvur. Almanca şartını ilandan kontrol et.",
+     "url": "https://jobs.dw.com/Jobs/1?lang=ger"
+    },
+    {
+     "id": "j-b3",
+     "name": "Studierendenwerk Bonn",
+     "what": "Mensa ve kafelerde mutfak, servis.",
+     "type": "ok",
+     "how": "CV'ni tek PDF olarak bewerbungen@studierendenwerk-bonn.de adresine gönder.",
+     "url": "https://www.studierendenwerk-bonn.de/en/about-us/careers"
+    },
+    {
+     "id": "j-b4",
+     "name": "Öğrenci iş panoları",
+     "what": "Ders, ofis, etkinlik, mağaza işleri tek yerde.",
+     "type": "ask",
+     "how": "Sayfadaki Studierendenwerk ve üniversite panolarına haftada iki kez bak.",
+     "url": "https://www.uni-bonn.de/de/studium/beratung-und-service/finanzierung-und-foerderung/studieren-und-geld-verdienen"
+    },
+    {
+     "id": "j-b5",
+     "name": "Berlitz Bonn",
+     "what": "Yetişkinlere İngilizce dersi. Oxfordstraße 24.",
+     "type": "no",
+     "how": "Eğitmen ilanları serbest çalışma olarak geçiyor. Önce yabancılar dairesinden izin al, sonra başvur.",
+     "url": "https://www.berlitz.com/en-de/careers/jobs/instructors"
+    }
+   ]
+  },
+  {
+   "id": "chemnitz",
+   "name": "Chemnitz",
+   "places": [
+    {
+     "id": "j-c1",
+     "name": "TU Chemnitz iş portalı",
+     "what": "Üniversite asistanlıkları ve şehirdeki öğrenci işleri.",
+     "type": "ok",
+     "how": "Studentische veya Wissenschaftliche Hilfskraft ile Werkstudent ilanlarını süz. Başvuru adresi ilanda yazar.",
+     "url": "https://www.tu-chemnitz.de/career-service/jobboerse/index.php"
+    },
+    {
+     "id": "j-c2",
+     "name": "Uluslararası Üniversite Merkezi (IUZ)",
+     "what": "Yabancı öğrencilere destek. Daha önce ayda yaklaşık 30 saatlik asistan ilanı açtı.",
+     "type": "ok",
+     "how": "Portalda IUZ diye ara. İlan yoksa dönem başında ofise uğrayıp sor.",
+     "url": "https://www.tu-chemnitz.de/career-service/jobboerse/index.php"
+    },
+    {
+     "id": "j-c3",
+     "name": "B&T Bildungsteam",
+     "what": "Etüt merkezi. TU portalında Werkstudent ve yarı zamanlı ders ilanları çıktı.",
+     "type": "ok",
+     "how": "İngilizce için yer olup olmadığını sor. Ders Almanca anlatılabilir, seviyeni açık yaz.",
+     "url": "https://www.tu-chemnitz.de/career-service/jobboerse/index.php"
+    },
+    {
+     "id": "j-c4",
+     "name": "Studentenwerk Chemnitz-Zwickau",
+     "what": "Mensa ve kafeterya işleri.",
+     "type": "ok",
+     "how": "Kariyer sayfasına bak, mensada sorumluya da sor.",
+     "url": "https://www.swcz.de/en/about-us/careers/"
+    },
+    {
+     "id": "j-c5",
+     "name": "Schülerhilfe Chemnitz",
+     "what": "Öğrencilere okul dersi desteği, genelde öğleden sonra.",
+     "type": "no",
+     "how": "İlanları serbest çalışma olarak geçiyor. Minijob sözleşmesi verip vermediklerini sor, vermezlerse önce izin al.",
+     "url": "https://www.stepstone.de/jobs/tutor-in/in-chemnitz"
+    }
+   ]
+  },
+  {
+   "id": "leipzig",
+   "name": "Leipzig",
+   "places": [
+    {
+     "id": "j-l1",
+     "name": "Studentenwerk Leipzig iş bürosu",
+     "what": "Ücretsiz öğrenci iş portalı. İngilizce ders ilanları da çıkıyor.",
+     "type": "ask",
+     "how": "Üniversite kaydından sonra portala üye ol, kimliğini doğrulat. Sonra ilandan iletişim bilgisini al.",
+     "url": "https://jobvermittlung.studentenwerk-leipzig.de/user/register"
+    },
+    {
+     "id": "j-l2",
+     "name": "Leipzig Üniversitesi",
+     "what": "Bölümlerde ve ofislerde asistanlık.",
+     "type": "ok",
+     "how": "Lisansın bittiği için WHK ilanlarına bak. SHK ilanlarının bazıları lisans mezununu almıyor.",
+     "url": "https://www.jobportal.uni-leipzig.de/"
+    },
+    {
+     "id": "j-l3",
+     "name": "DHL Hub Leipzig",
+     "what": "Havalimanında paket ayırma. Hafta sonu çok öğrenci çalışıyor. Fiziksel iş.",
+     "type": "ok",
+     "how": "CV'ni bewerbung-leipzig@dhl.com adresine gönder. Saatleri ve ulaşımı baştan sor.",
+     "url": "https://www.dhl.com/de-en/home/about-us/dhl-hub-leipzig/contact/careers-form-hub-leipzig.html"
+    },
+    {
+     "id": "j-l4",
+     "name": "inlingua Leipzig",
+     "what": "Dil okulu, İngilizce dersi.",
+     "type": "ask",
+     "how": "Ders deneyiminle başvur. İlk soruda maaşlı sözleşme verip vermediklerini öğren.",
+     "url": "http://www.inlingua-leipzig.com/"
+    },
+    {
+     "id": "j-l5",
+     "name": "Berlitz Leipzig",
+     "what": "Yetişkinlere İngilizce dersi. Petersstraße 32/34.",
+     "type": "no",
+     "how": "Eğitmen ilanları serbest çalışma olarak geçiyor. Önce yabancılar dairesinden izin al, sonra başvur.",
+     "url": "https://www.berlitz.com/en-de/careers/jobs/instructors"
+    }
+   ]
+  }
+ ],
+ "mails": [
+  {
+   "name": "Ders işi için (İngilizce)",
+   "subject": "English teacher looking for a part-time position",
+   "body": "Dear Sir or Madam,\n\nI am a master's student at [Üniversite] and have [kaç yıl] years of experience as [mesleğin]. I hold a degree in [bölümün] from [üniversiten].\n\nI am looking for a part-time job of up to [10] hours per week. As an international student I can work on an employment contract (Minijob or Werkstudent). Do you offer this type of contract?\n\nMy CV and enrolment certificate are attached. I would be happy to teach a trial lesson.\n\nKind regards,\n[Ad Soyad]\n[Telefon]"
+  },
+  {
+   "name": "Mensa, kargo, mağaza için (Almanca)",
+   "subject": "Bewerbung als studentische Aushilfe",
+   "body": "Sehr geehrte Damen und Herren,\n\nich studiere im Master an der [Üniversite] und suche einen Nebenjob mit bis zu [10] Stunden pro Woche. Ich bin zuverlässig und lerne schnell. Ich spreche sehr gut Englisch und Deutsch auf Niveau [B1].\n\nIch kann ab [Tarih] anfangen. Meinen Lebenslauf und meine Immatrikulationsbescheinigung finden Sie im Anhang.\n\nÜber eine Einladung zum Gespräch freue ich mich.\n\nMit freundlichen Grüßen\n[Ad Soyad]\n[Telefon]"
+  }
+ ]
+}
